@@ -355,6 +355,11 @@ attach boxed title to top*,
     \makebox[0pt][c]{#1\hspace{4mm}}%
 }
 
+\tcbset{
+    codebox stretch/.store in=\CodeBoxStretch,
+    codebox stretch=1
+}
+
 %%%%% Style listings %%%%%
 \lstdefinestyle{moncode}{
     basicstyle = \ttfamily,
@@ -370,6 +375,8 @@ attach boxed title to top*,
     frame = none
 }
 
+
+
 %%%%% Environnement codebox %%%%%
 \newtcblisting{codebox}[1][]{
 	hbox , 
@@ -384,7 +391,8 @@ attach boxed title to top*,
 		},
     listing options = {
     	style = moncode ,
-    	xleftmargin = 0mm
+    	xleftmargin = 0mm ,
+    	basicstyle = \ttfamily\linespread{\CodeBoxStretch}\selectfont
     	},
     colframe=newred , colback=red!15 ,
     arc = 2pt , boxrule = 1.5pt,
