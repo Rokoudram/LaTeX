@@ -1,0 +1,68 @@
+\documentclass[oneside,12pt]{article}          % ----- article
+
+\input{../../inputs/loading_packages.tex}			% ----- Packages utiles
+\input{../../inputs/preambule_general.tex}         	% ----- Préambule feuilles de TD
+\input{../../inputs/mymacros.tex}                 % ----- Macros mathématiques
+\input{../../inputs/mise_en_page.tex} 		   	% ----- Macros de mise en page
+
+\geometry{
+    a5paper,
+    landscape,
+    left=20pt,
+    right=30pt,
+    top=70pt,
+    bottom=40pt
+}
+
+\usepackage{pgfpages}
+\pgfpagesuselayout{2 on 1}[a4paper]
+
+\usepackage{atbegshi}
+  % duplicate the content at shipout time
+  \AtBeginShipout{
+    \pgfpagesshipoutlogicalpage{1}\copy\AtBeginShipoutBox
+    \pgfpagesshipoutlogicalpage{2}\box\AtBeginShipoutBox
+    \pgfshipoutphysicalpage
+  }
+
+
+\fancyhead[RF]{}
+\fancyhf[LH]{..............................}
+\fancyhead[R]{T\up{ale} STMG 4}            % En-tête droit
+\fancyhead[C]{Remédiation DS \no 2}
+\fancyhf[CF]{\footnotesize{\etablissement}}                     % En-tête central
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+\begin{enumerate}[itemsep = 2mm]
+	\item Calculer les $5$ premiers termes de la suite numérique $(u_n)$ définie par $u_n = 2^n + n$ \\[5pt]
+	\phantom{}\dotfill
+	
+	\item On considère une suite arithmétique $(v_n)$ vérifiant $u_8 = 19$ et $u_{14} = 55$
+	\begin{enumerate}
+		\item Déterminer $r$ la raison de la suite $(v_n)$\\[5pt]
+	\phantom{}\dotfill
+		\item En déduire alors la valeur de $u_0$\\[5pt]
+	\phantom{}\dotfill
+	\end{enumerate}
+	
+	\item Soit $(w_n)$ une suite arithmétique de premier terme $w_1 = 5$ et de raison $r = 2$
+	\begin{enumerate}
+		\item Exprimer $w_n$ en fonction de $n$\\[5pt]
+	\phantom{}\dotfill
+		\item Calculer la somme $S = \sommek{5}{12} w_k$\\[20pt]
+	\phantom{}\lignes{3}
+	\end{enumerate}
+\end{enumerate}
+
+
+
+
+
+
+\end{document}

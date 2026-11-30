@@ -1,0 +1,81 @@
+\documentclass[oneside,12pt]{article}          % ----- article
+
+\input{../../inputs/loading_packages.tex}			% ----- Packages utiles
+\input{../../inputs/preambule_general.tex}         	% ----- Préambule feuilles de TD
+\input{../../inputs/mymacros.tex}                 % ----- Macros mathématiques
+\input{../../inputs/mise_en_page.tex} 		   	% ----- Macros de mise en page
+
+\geometry{
+    a5paper,
+    landscape,
+    left=20pt,
+    right=30pt,
+    top=60pt,
+    bottom=55pt
+}
+
+\usepackage{pgfpages}
+\pgfpagesuselayout{2 on 1}[a4paper]
+
+\usepackage{atbegshi}
+  % duplicate the content at shipout time
+  \AtBeginShipout{
+    \pgfpagesshipoutlogicalpage{1}\copy\AtBeginShipoutBox
+    \pgfpagesshipoutlogicalpage{2}\box\AtBeginShipoutBox
+    \pgfshipoutphysicalpage
+  }
+
+
+\fancyhead[RF]{}
+
+\fancyhead[R]{2\up{nd} générale}            % En-tête droit
+\fancyhead[C]{DS \no 4 - Remédiation}
+\fancyhf[CF]{\footnotesize{\etablissement}}                     % En-tête central
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+\begin{minipage}{0.5\textwidth}
+	\begin{enumerate}[itemsep = 2mm]
+	 	\item Donner une égalité de vecteurs assurant que $ABCD$ est un parallélogramme : \dotfill
+	 	
+	 	\item Tracer dans le cadre correspondant deux vecteurs $\vv{u}$ et $\vv{v}$ ayant la même norme mais pas la même direction.
+	 	
+	 	\item Tracer dans le cadre correspondant le vecteur $\vv{u} + \vv{v}$. Faire apparaître les traits de construction.
+	 	
+	 	\item Simplifier au maximum l'expression suivante :
+	 	
+	 	$\vv{AB} + \vv{CD} + \vv{BD} + \vv{CB} + \vv{DA}$
+	 	
+%	 	\item Soient $\vcoord{u}{3\\2}$ et $\vcoord{v}{-2\\1}$
+%	 	
+%	 	Donner les coordonnées de $\vv{u} - \vv{v}$
+	\end{enumerate}
+\end{minipage} \hspace{1cm}
+\begin{minipage}{0.5\textwidth}
+	\begin{tikzpicture}
+		\draw (0,0) rectangle (8,9) ;
+		\draw[thick] (0,3) -- (8,3) ;
+		\draw[thick] (0,6) -- (8,6) ;
+		
+		%%% Question 2 %%%
+		\draw (0.25,8.75) node {2.} ;
+		
+		%%% Question 3 %%%
+		\draw (0.25,5.75) node {3.} ;
+		\draw[step = 1 , color = gray] (0,3) grid (8,6) ;
+		\draw[color = newred , line width = 1.5pt , ->] (1,4) -- node[left] {$\vv{u}$} (2,6) ;
+		\draw[color = newblue , line width = 1.5pt , ->] (4,4) -- node[above] {$\vv{v}$} (7,3) ;
+		
+		%%% Question 3 %%%
+		\draw (0.25,2.75) node {4.} ;
+	\end{tikzpicture}
+\end{minipage}
+
+
+\end{document}
+
