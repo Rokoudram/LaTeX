@@ -1,0 +1,56 @@
+\documentclass[oneside,12pt]{exam}          % ----- exam
+
+\input{../../../inputs/loading_packages.tex}			% ----- Packages utiles
+\input{../../../inputs/preambule_controle.tex}		% ----- Préambule feuilles de TD
+\input{../../../inputs/mymacros.tex}                 % ----- Macros mathématiques
+\input{../../../inputs/mise_en_page.tex} 		   	% ----- Macros de mise en page
+
+\geometry{left=30pt, right=30pt, top=100pt, bottom=55pt} % ----- Marges
+
+\begin{document}
+
+
+\firstpageheader{Prénom : ..................................................\\[10mm] Nom : ....................................................... }{}{Classe : ......................... \\[10mm] Date : .........................}
+
+\footer{}{\footnotesize \etablissement}{}
+
+\hrulefill\raisebox{-1.9pt}{\quad\decofourleft~\decosix~\decofourright \quad}\hrulefill
+\begin{center}
+	\textbf{\large Automatismes \no 5 (Évalué)}
+\end{center}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\renewcommand{\arraystretch}{3}
+
+\begin{center}
+	\begin{tabular}{| P{2cm} | P{10cm} | P{5cm} |} \hline
+		\textbf{n°} & \textbf{Question} & \textbf{Réponse} \\ \hline
+		1 & Si $f(x) = 4x - 1$, le point de coordonnées $(4 ~;~ 15)$ appartient-il à $\Ccal_f$ ? ? &  \\ \hline 
+    
+		2 &
+			On a représenté sur le graphique ci-contre différentes catégories d'une population. Quelle proportion de la population est occupée par la catégorie C ?
+			
+			\begin{tikzpicture}
+				\pie[after number = , text = inside , sum = 150 , radius = 2.25]
+				{45/{A}, 60/{B}, 30/{C}, 15/{D}}
+			\end{tikzpicture}
+		&  \\ \hline 
+		
+		3 & Quelle caractéristique n'est pas commune aux vecteurs $\vv{u}$ et $2\vv{u}$ ? &  \\ \hline 
+		
+		4 & Écrire avec une seule fraction : $\dfrac{3}{x} + \dfrac{x}{5}$ &  \\ \hline 
+		
+		5 & Combien mesure la surface d'un cube de $3$ cm de côté ? & \\ \hline 
+		
+		6 & Vrai ou faux ?
+		
+		Multiplier un nombre par 10 donne toujours un plus grand résultat que de lui rajouter 10. &  \\ \hline 
+	\end{tabular}
+\end{center}
+
+
+\end{document}

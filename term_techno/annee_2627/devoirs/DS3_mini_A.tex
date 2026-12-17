@@ -1,0 +1,189 @@
+\documentclass[oneside,12pt]{exam}          % ----- exam
+
+\input{../../../inputs/loading_packages.tex}			% ----- Packages utiles
+\input{../../../inputs/preambule_controle.tex}		% ----- Préambule feuilles de TD
+\input{../../../inputs/mymacros.tex}                 % ----- Macros mathématiques
+\input{../../../inputs/mise_en_page.tex} 		   	% ----- Macros de mise en page
+
+\geometry{left=30pt, right=30pt, top=75pt, bottom=55pt} % ----- Marges
+
+\begin{document}
+
+
+\firstpageheader{Prénom : ........................................\\[3mm] Nom : ............................................. }{}{Classe : ............... \\[3mm] Date : ...............}
+\footer{}{\footnotesize \etablissement}{}
+
+\hrulefill\raisebox{-1.9pt}{\quad\decofourleft~\decosix~\decofourright \quad}\hrulefill
+
+\begin{center}
+	\textbf{\large Petit devoir surveillé \no 3 (30 min) -	Sujet A}
+\end{center}
+\vspace{-5pt}
+Vous êtes invité\textperiodcentered e\textperiodcentered s à faire figurer sur votre copie toute trace de recherche, même incomplète ou non fructueuse, que vous aurez développée. La qualité de votre rédaction, la clarté et la précision de vos raisonnements seront prises en compte dans l’appréciation de votre copie.
+
+Les élèves disposant d'un P.A.P. n'ont pas à traiter les questions marquées du symbole $\bigstar$
+
+\vspace{-8pt}\hrulefill\raisebox{-1.9pt}{\quad\decofourleft~\decosix~\decofourright \quad}\hrulefill
+\vspace{5pt}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Dérivation}
+
+Déterminer l'expression de la dérivée de chacune des fonctions suivantes :
+
+\renewcommand{\arraystretch}{2}
+\begin{tabular}{p{0.45\textwidth} p{3mm}|p{3mm} p{0.45\textwidth}}
+	$f(x) = x^3 - 5x$ &&& $g(x) = 8 + 9x - 3x^2$ \\
+	$f'(x) = $ \dotfill &&& $g'(x) = $ \dotfill \\
+	$f'(x) = $ \dotfill &&& $g'(x) = $ \dotfill \\[3mm] \hline
+	
+	$h(x) = -7x^3 + 3 + 10x^2 - 9x $ &&& $k(x) = (2x + 1)^2$ \\
+	$h'(x) = $ \dotfill &&& $k'(x) = $ \dotfill \\
+	$h'(x) = $ \dotfill &&& $k'(x) = $ \dotfill \\
+\end{tabular}
+
+
+
+\section{Signes}
+On considère la fonction $f$ définie sur $[-5 ~;~ 3[ \bbigcup ]3 ~;~ 5]$ par $f(x) = \dfrac{(3x + 1)(2x - 5)}{x - 3}$
+
+Compléter le tableau de signes de la fonction $f$ donné dans la page suivante en précisant tous les calculs utiles :
+
+\lignes[5mm]{7}
+
+\newgeometry{left = 30pt , right = 30pt , top = 40pt , bottom = 55pt}
+
+\begin{center}
+	\begin{tikzpicture}
+		\tkzTabInit[lgt = 3 , espcl = 3.5 , color , colorL=gray!25 , colorV=gray!25]
+			{$x$ /1 , /1 , /1 , /1 , $f(x)$ /1}
+			{,,,,}
+		\tkzTabLine{}
+		\tkzTabLine{}
+		\tkzTabLine{}
+		\tkzTabLine{}
+	\end{tikzpicture}
+\end{center}
+
+
+
+\section{Variations}
+
+On considère la fonction $g$ définie sur $\RR$ par $g(x) = 4x^3 - 21x^2 - 24x + 15$
+
+\begin{enumerate}
+	\item Calculer la dérivée de la fonction $g$. \\[3mm]
+	$g'(x) = $ \dotfill
+	
+	\item Montrer que $g'(x) = 6(x-4)(2x+1)$ 
+	
+	\lignes{3}
+	
+	\item Compléter alors le tableau de variations de la fonction $g$ ci-contre en faisant figurer les calculs utiles :
+	
+	\lignes{5}
+	
+	\begin{center}
+	\begin{tikzpicture}
+		\tkzTabInit[lgt = 3 , espcl = 3.5 , color , colorL=gray!25 , colorV=gray!25]
+			{$x$ /1 , /1 , /1 , $g'(x)$ /1 , $g(x)$ /2}
+			{,,,,}
+		\tkzTabLine{}
+		\tkzTabLine{}
+		\tkzTabLine{}
+		\tkzTabLine{}
+	\end{tikzpicture}
+\end{center}
+\end{enumerate}
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%% CORRECTION %%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newpage
+\setcounter{section}{0}
+\color{newblue}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{center}
+	\large Correction
+\end{center}
+
+\section{Dérivation}
+
+Déterminer l'expression de la dérivée de chacune des fonctions suivantes :
+
+\renewcommand{\arraystretch}{2}
+\begin{tabular}{p{0.45\textwidth} p{3mm}|p{3mm} p{0.45\textwidth}}
+	$f(x) = x^3 - 5x$ &&& $g(x) = 8 + 9x - 3x^2$ \\
+	$f'(x) = 3x^2 - 5 \times 1$ &&& $g'(x) = 0 + 9\times 1 - 3 \times 2x$  \\
+	$f'(x) = 3x^2 - 5$ &&& $g'(x) = 9 - 6x$  \\[3mm] \hline
+	
+	$h(x) = -7x^3 + 3 + 10x^2 - 9x $ &&& $k(x) = (2x + 1)^2 = 4x^2 + 4x + 1$ \\
+	$h'(x) = -7 \times 3x^2 + 0 + 10 \times 2x - 9 \times 1$  &&& $k'(x) = 4\times2x + 4\times1 + 0$  \\
+	$h'(x) = -21x^2 + 20x - 9$  &&& $k'(x) = 8x + 4$ \
+\end{tabular}
+
+
+
+\section{Signes}
+On considère la fonction $f$ définie sur $[-5 ~;~ 3[ \bbigcup ]3 ~;~ 5]$ par $f(x) = \dfrac{(3x + 1)(2x - 5)}{x - 3}$
+
+Compléter le tableau de signes de la fonction $f$ donné dans la page suivante en précisant tous les calculs utiles :
+
+\lignes[5mm]{7}
+
+\newgeometry{left = 30pt , right = 30pt , top = 40pt , bottom = 55pt}
+
+\begin{center}
+	\begin{tikzpicture}
+		\tkzTabInit[lgt = 3 , espcl = 3.5 , color , colorL=gray!25 , colorV=gray!25]
+			{$x$ /1 , $3x+1$ /1 , $2x-5$ /1 , $x-3$ /1 , $f(x)$ /1}
+			{$-5$ , $-\frac{1}{3}$ , $\frac{5}{2}$ , $3$ , $5$}
+		\tkzTabLine{, - , z , + , t , + , t , +}
+		\tkzTabLine{, - , t , - , z , + , t , +}
+		\tkzTabLine{, - , t , - , t , - , z , +}
+		\tkzTabLine{, - , z , + , z , - , z , +}
+	\end{tikzpicture}
+\end{center}
+
+
+
+\section{Variations}
+
+On considère la fonction $g$ définie sur $\RR$ par $g(x) = 4x^3 - 21x^2 - 24x + 15$
+
+\begin{enumerate}
+	\item Calculer la dérivée de la fonction $g$. \\[3mm]
+	$g'(x) = $ \dotfill
+	
+	\item Montrer que $g'(x) = 6(x-4)(2x+1)$ 
+	
+	\lignes{3}
+	
+	\item Compléter alors le tableau de variations de la fonction $g$ ci-contre en faisant figurer les calculs utiles :
+	
+	\lignes{5}
+	
+	\begin{center}
+	\begin{tikzpicture}
+		\tkzTabInit[lgt = 3 , espcl = 3.5 , color , colorL=gray!25 , colorV=gray!25]
+			{$x$ /1 , /1 , /1 , $g'(x)$ /1 , $g(x)$ /2}
+			{,,,,}
+		\tkzTabLine{}
+		\tkzTabLine{}
+		\tkzTabLine{}
+		\tkzTabLine{}
+	\end{tikzpicture}
+\end{center}
+\end{enumerate}
+
+
+
+\end{document}
